@@ -9,6 +9,10 @@ Liste validée avec le commanditaire. L'agent priorise ces sources dans ses rech
 - **Blog La Veille de Gér@ld** — https://laveilledegerald.wordpress.com/
 - **Blog du Modérateur (BDM)** — https://www.blogdumoderateur.com/ et sa section IA https://www.blogdumoderateur.com/ia/
   Source cible pour l'actualité IA généraliste francophone.
+- **Le Collimateur (UQAM)** — https://collimateur.uqam.ca/
+  Site de veille pédagogique et pédagonumérique en enseignement supérieur de l'Université du Québec à Montréal
+  (Carrefour d'innovation et de pédagogie universitaire), avec balado et infolettre. Source francophone de
+  référence pour la pédagogie innovante et la recherche en éducation.
 
 ## YouTube
 
